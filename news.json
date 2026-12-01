@@ -40,6 +40,25 @@
    ],
    "start": "2026-12-01T12:00:00-05:00",
    "end": "2026-12-05T23:59:00-05:00"
+  },
+  {
+   "id": "2026-11-30-hornsby-raitt-tour",
+   "text": "🎹 Bruce Hornsby & Bonnie Raitt announce 'The Tide Will Rise' summer 2027 tour · tickets Dec 4",
+   "artists": [
+    "Bruce Hornsby",
+    "Bruce Hornsby & The Range"
+   ],
+   "start": "2026-12-01T06:00:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00"
+  },
+  {
+   "id": "2026-11-30-eagles-sphere-2027",
+   "text": "🎸 Eagles add two Sphere shows, March 26-27, 2027, after topping a million tickets sold there",
+   "artists": [
+    "Eagles"
+   ],
+   "start": "2026-12-01T06:00:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00"
   }
  ]
 }
