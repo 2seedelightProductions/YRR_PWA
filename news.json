@@ -86,6 +86,25 @@
    ],
    "start": "2026-12-01T06:00:00-05:00",
    "end": "2026-12-10T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-01-toto-2027-north-america",
+   "text": "🎹 Toto add spring 2027 dates in Canada and the U.S. for their 50th anniversary · tickets Dec 4",
+   "artists": [
+    "Toto"
+   ],
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-01-zz-top-2027-hot-one",
+   "text": "🎸 ZZ Top's 'The Hot One' tour hits the road Feb 25 to April 30, 2027 · tickets Dec 4",
+   "artists": [
+    "ZZ Top",
+    "Zz Top"
+   ],
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00"
   }
  ]
 }
