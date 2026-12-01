@@ -68,6 +68,24 @@
    ],
    "start": "2026-12-01T08:00:00-05:00",
    "end": "2026-12-10T23:59:00-05:00"
+  },
+  {
+   "id": "2026-11-25-henry-garner",
+   "text": "🕯️ Remembering Henry Garner Jr., Rose Royce's original drummer",
+   "artists": [
+    "Rose Royce"
+   ],
+   "start": "2026-12-01T06:00:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00"
+  },
+  {
+   "id": "2026-11-30-deep-purple-2027",
+   "text": "🎸 Deep Purple return in 2027: about two dozen shows, Feb to June, after Ian Gillan's health scare",
+   "artists": [
+    "Deep Purple"
+   ],
+   "start": "2026-12-01T06:00:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00"
   }
  ]
 }
