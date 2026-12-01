@@ -1,0 +1,26 @@
+{
+ "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
+ "items": [
+  {
+   "id": "2026-11-28-mike-love",
+   "text": "🕯️ Remembering Mike Love of the Beach Boys · 1941–2026",
+   "artists": [
+    "Beach Boys",
+    "The Beach Boys"
+   ],
+   "start": "2026-11-29T00:00:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00"
+  },
+  {
+   "id": "2026-11-30-ann-wilson-femur",
+   "text": "💐 Get well soon, Ann Wilson · Heart's singer broke her femur on tour and canceled her last 2026 shows",
+   "artists": [
+    "Heart",
+    "Ann Wilson",
+    "Mike Reno & Ann Wilson"
+   ],
+   "start": "2026-11-30T12:00:00-05:00",
+   "end": "2026-12-07T23:59:00-05:00"
+  }
+ ]
+}

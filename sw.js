@@ -1,9 +1,9 @@
-// Yacht Rock Radio PWA — Service Worker v1.5.9 111726 (crawl lines scroll once before advancing)
+// Yacht Rock Radio PWA — Service Worker v1.6.0 120126 (news desk lines in the crawl)
 // v1.5.2: Stream/media requests now BYPASS the service worker entirely.
 // Previously respondWith(fetch()) proxied the endless Live365 stream through
 // the SW; when the browser froze/killed the SW (screen off, app backgrounded)
 // the stream died after the buffer drained.
-const CACHE_NAME = 'yacht-rock-v1-5-9';
+const CACHE_NAME = 'yacht-rock-v1-6-0';
 const SHELL_FILES = [
   '/',
   '/index.html',
@@ -70,7 +70,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Live data on our own site — always from the network, never cached
-  if (url.pathname.startsWith('/api/') || url.pathname === '/crawl-promos.json' || url.pathname === '/dd-notes.json') {
+  if (url.pathname.startsWith('/api/') || url.pathname === '/crawl-promos.json' || url.pathname === '/news.json' || url.pathname === '/dd-notes.json') {
     return;
   }
 
