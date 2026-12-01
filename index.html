@@ -1815,7 +1815,7 @@ const STREAM_URL    = 'https://streaming.live365.com/a78484';
 const META_URL      = 'https://api.live365.com/station/a78484';
 const META_INTERVAL    = 12000;
 const METADATA_DELAY_MS = 45000; // ms to hold metadata before display — tune range 30000–60000
-const APP_VERSION   = 'v1.5.9';
+const APP_VERSION   = 'v1.6.0';
 const VOTE_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzjSRhTlDhUPcEvnHFQWntK5jd5pGPiI4WI-ULOelVTt0-PjcpOdaat3FbSux4dCS2Vgg/exec';
 
 // ── State ────────────────────────────────────────────────────────
@@ -2750,6 +2750,7 @@ function isNonMusic(title, artist) {
 // Promos live on the prep site so they can change without an app update.
 // Each: { "text": "...", "start": "2026-11-12T00:00:00-05:00", "end": "..." } (dates optional)
 const PROMO_URL = '/crawl-promos.json';
+const NEWS_URL  = '/news.json';
 let _promos = [
   'Call or text us anytime · 702-YR-YACHT',
   'Join the Yacht Club Lunch Bunch · yachtclublunch.com',
@@ -2795,12 +2796,17 @@ async function loadPromos() {
   try {
     const r = await fetch(PROMO_URL, { cache: 'no-store' });
     const d = await r.json();
+    // News desk lines (/news.json, written by the YRR news desk) ride along with the promos.
+    // Each one expires on its own "end"; "artists" ties it to those artists' songs.
+    let news = [];
+    try { news = ((await (await fetch(NEWS_URL, { cache: 'no-store' })).json()).items || []).map(n => ({ ...n, kind: 'news' })); } catch (_) {}
     const now = new Date();
-    const live = (d.promos || []).filter(p => p && p.text &&
+    const all = (d.promos || []).concat(news);
+    const live = all.filter(p => p && p.text &&
       (!p.start || new Date(p.start) <= now) && (!p.end || now <= new Date(p.end)));
-    _allPromos = d.promos || [];
+    _allPromos = all;
     _livePromos = live;
-    const rot = activePromos().filter(p => p.kind !== 'y4550');
+    const rot = activePromos().filter(p => p.kind !== 'y4550' && p.rotate !== false);
     if (rot.length) _promos = rot;
   } catch (_) { /* keep defaults */ }
 }
@@ -2814,7 +2820,7 @@ function showPromo(onDone) {
   ['npLabel','npDot','npTitle','npDot2','npArtist','npTour'].forEach(id => {
     const el = document.getElementById(id); if (el) el.style.display = 'none';
   });
-  const rot = _allPromos.length ? activePromos().filter(p => p.kind !== 'y4550') : _promos;
+  const rot = _allPromos.length ? activePromos().filter(p => p.kind !== 'y4550' && p.rotate !== false) : _promos;
   const list = (rot.length ? rot : _promos).map(p => typeof p === 'string' ? { text: p } : p);
   const promo = nextPromo(list);
   idle.textContent = promo.text;
@@ -3135,12 +3141,15 @@ function setTourLine(d) {
   el.classList.toggle('no-link', !d.url);
   el.onclick = d.url ? () => window.open(d.url, '_blank', 'noopener') : null;
 }
-// Today's birthday for the artist on air (from crawl-promos.json "artist" field)
+// Today's news-desk line or birthday for the artist on air ("artist"/"artists" fields)
 function _normName(s) { return String(s || '').toLowerCase().replace(/^the\s+/, '').replace(/&/g, 'and').replace(/[^a-z0-9]/g, ''); }
 function birthdayFor(artist) {
   const a = _normName(String(artist || '').split(/\s+(?:f\.?|ft\.?|feat\.?|featuring|w\/|w|with)\s+/i)[0].replace(/\s*\(.*?\)\s*/g, ' '));
   const now = new Date();
-  return activePromos().find(p => p.kind !== 'y4550' && p.artist && _normName(p.artist) === a);
+  // a news-desk line about this artist (e.g. a death or a cancelled tour) beats a birthday
+  const hits = activePromos().filter(p => p.kind !== 'y4550' &&
+    [p.artist, ...(p.artists || [])].some(x => x && _normName(x) === a));
+  return hits.find(p => p.kind === 'news') || hits[0];
 }
 // This week's Your 45's Are 50 chart, when the song on air was on it
 function countdownFor(title, artist) {
