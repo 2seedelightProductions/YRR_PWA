@@ -151,6 +151,16 @@
    ],
    "start": "2026-12-03T09:00:00-05:00",
    "end": "2026-12-13T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-04-rick-springfield-hitsville",
+   "text": "🎸 Rick Springfield: new album due in April, and a tour with REO's Kevin Cronin and John Cafferty",
+   "artists": [
+    "Rick Springfield",
+    "REO Speedwagon"
+   ],
+   "start": "2026-12-05T23:00:00-05:00",
+   "end": "2026-12-14T23:59:00-05:00"
   }
  ]
 }
