@@ -2,6 +2,16 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-07-styx-chicago-2027",
+   "text": "🎸 Styx & Chicago team up again: Windy Cities Tour, summer 2027 · tickets Fri Dec 11",
+   "artists": [
+    "Chicago",
+    "Styx"
+   ],
+   "start": "2026-12-07T15:00:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-06-kevin-godley",
    "text": "🕯️ Remembering Kevin Godley of 10cc, drummer and voice on 'I'm Not in Love'",
    "artists": [
