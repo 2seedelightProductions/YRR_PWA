@@ -2,6 +2,24 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-08-skynyrd-foreigner-2027-tour",
+   "text": "🎸 Foreigner & Lynyrd Skynyrd team up again: 16 U.S. dates, Aug–Sept 2027",
+   "artists": [
+    "Foreigner"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-18T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-08-heart-2027-dates",
+   "text": "🎤 Heart adds 2027 shows, including two Las Vegas nights with Halestorm in June",
+   "artists": [
+    "Heart"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-18T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-08-fleetwood-mac-the-chain-doc",
    "text": "🎬 'Fleetwood Mac: The Chain' documentary premieres Jan. 29 on Apple TV",
    "artists": [
