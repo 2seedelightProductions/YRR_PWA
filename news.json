@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-07-jonathan-cain-staying-journey",
+   "text": "🎹 Journey's Jonathan Cain changes his mind about retiring after the Final Frontier tour",
+   "artists": [
+    "Journey"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-04-cliff-richard-uk-number-one",
    "text": "🏆 Cliff Richard, 86, tops the UK album chart again with 'Only Number Ones'",
    "artists": [
