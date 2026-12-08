@@ -2,6 +2,24 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-07-james-taylor-home-fire",
+   "text": "💙 James Taylor and his family are safe after a fire destroyed his Berkshires home",
+   "artists": [
+    "James Taylor"
+   ],
+   "start": "2026-12-08T10:00:00-05:00",
+   "end": "2026-12-15T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-08-pink-floyd-dark-side-1000-weeks",
+   "text": "🌙 Pink Floyd's 'Dark Side of the Moon' hits 1,000 weeks on the Billboard 200",
+   "artists": [
+    "Pink Floyd"
+   ],
+   "start": "2026-12-08T10:00:00-05:00",
+   "end": "2026-12-18T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-07-elton-john-london-billions-club",
    "text": "🚀 Elton John and his band play a one-night-only London show on December 17",
    "artists": [
