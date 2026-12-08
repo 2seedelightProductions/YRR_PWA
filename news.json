@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-07-billy-joel-band-plays-without-him",
+   "text": "🎹 Billy Joel's longtime band played his songs in Atlantic City as Billy keeps recovering",
+   "artists": [
+    "Billy Joel"
+   ],
+   "start": "2026-12-08T19:00:00-05:00",
+   "end": "2026-12-15T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-08-michael-mcdonald-gta-vi-song",
    "text": "🎶 Michael McDonald's new song with Justice opens 'Grand Theft Auto VI'; new Doobies album in the works",
    "artists": [
