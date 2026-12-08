@@ -2,6 +2,36 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-07-elton-john-london-billions-club",
+   "text": "🚀 Elton John and his band play a one-night-only London show on December 17",
+   "artists": [
+    "Elton John"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-07-phil-collins-gma-health",
+   "text": "💙 Phil Collins says he's 'bounced back, hugely' after his 2024 health scare",
+   "artists": [
+    "Phil Collins",
+    "Genesis"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-15T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-08-rock-hall-2026-abc-special",
+   "text": "🏆 Congrats to Rock & Roll Hall of Famers Phil Collins, Luther Vandross and Sade",
+   "artists": [
+    "Phil Collins",
+    "Luther Vandross",
+    "Sade"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-15T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-08-eagles-hotel-california-50",
    "text": "🎸 Happy 50th to the Eagles' 'Hotel California', released December 8, 1976",
    "artists": [
