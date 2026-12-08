@@ -2,6 +2,18 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-08-fleetwood-mac-the-chain-doc",
+   "text": "🎬 'Fleetwood Mac: The Chain' documentary premieres Jan. 29 on Apple TV",
+   "artists": [
+    "Fleetwood Mac",
+    "Stevie Nicks",
+    "Lindsey Buckingham",
+    "Lindsey Buckingham & Stevie Nicks"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-08-ronnie-wood-solo-tour-2027",
    "text": "🎸 Ronnie Wood takes his Ammo Band on a North American solo tour in March",
    "artists": [
