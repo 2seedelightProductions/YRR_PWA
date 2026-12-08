@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-08-ronnie-wood-solo-tour-2027",
+   "text": "🎸 Ronnie Wood takes his Ammo Band on a North American solo tour in March",
+   "artists": [
+    "Rolling Stones"
+   ],
+   "start": "2026-12-08T12:00:00-05:00",
+   "end": "2026-12-18T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-07-james-taylor-home-fire",
    "text": "💙 James Taylor and his family are safe after a fire destroyed his Berkshires home",
    "artists": [
