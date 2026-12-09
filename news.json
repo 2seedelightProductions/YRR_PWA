@@ -2,6 +2,24 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-08-u2-2027-more-stadium-shows",
+   "text": "🎸 U2 add five more North American stadium shows for 2027; tickets on sale Dec. 14",
+   "artists": [
+    "U2"
+   ],
+   "start": "2026-12-09T09:00:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00"
+  },
+  {
+   "id": "2026-12-08-the-who-teenage-cancer-trust-2027",
+   "text": "🎤 The Who return to London's Royal Albert Hall in March for two Teenage Cancer Trust nights",
+   "artists": [
+    "Who"
+   ],
+   "start": "2026-12-09T09:00:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-07-billy-joel-band-plays-without-him",
    "text": "🎹 Billy Joel's longtime band played his songs in Atlantic City as Billy keeps recovering",
    "artists": [
