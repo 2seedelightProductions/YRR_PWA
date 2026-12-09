@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-09-deen-castronovo-leaves-journey",
+   "text": "🥁 Journey drummer Deen Castronovo steps down to focus on himself and his family",
+   "artists": [
+    "Journey"
+   ],
+   "start": "2026-12-09T12:00:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-08-u2-2027-more-stadium-shows",
    "text": "🎸 U2 add five more North American stadium shows for 2027; tickets on sale Dec. 14",
    "artists": [
