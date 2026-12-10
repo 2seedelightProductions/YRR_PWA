@@ -2,6 +2,16 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-09-zz-top-uk-2027",
+   "text": "🎸 ZZ Top take 'The Hot One!' tour to the UK next July: Manchester, Wolverhampton, London",
+   "artists": [
+    "ZZ Top",
+    "Zz Top"
+   ],
+   "start": "2026-12-10T12:00:00-05:00",
+   "end": "2026-12-18T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-09-deen-castronovo-leaves-journey",
    "text": "🥁 Journey drummer Deen Castronovo steps down to focus on himself and his family",
    "artists": [
