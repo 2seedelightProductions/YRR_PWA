@@ -49,15 +49,6 @@
    "end": "2026-12-17T23:59:00-05:00"
   },
   {
-   "id": "2026-12-07-billy-joel-band-plays-without-him",
-   "text": "🎹 Billy Joel's longtime band played his songs in Atlantic City as Billy keeps recovering",
-   "artists": [
-    "Billy Joel"
-   ],
-   "start": "2026-12-08T19:00:00-05:00",
-   "end": "2026-12-15T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-08-michael-mcdonald-gta-vi-song",
    "text": "🎶 Michael McDonald's new song with Justice opens 'Grand Theft Auto VI'; new Doobies album in the works",
    "artists": [
@@ -107,15 +98,6 @@
    "end": "2026-12-18T23:59:00-05:00"
   },
   {
-   "id": "2026-12-07-james-taylor-home-fire",
-   "text": "💙 James Taylor and his family are safe after a fire destroyed his Berkshires home",
-   "artists": [
-    "James Taylor"
-   ],
-   "start": "2026-12-08T10:00:00-05:00",
-   "end": "2026-12-15T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-08-pink-floyd-dark-side-1000-weeks",
    "text": "🌙 Pink Floyd's 'Dark Side of the Moon' hits 1,000 weeks on the Billboard 200",
    "artists": [
@@ -134,36 +116,6 @@
    "end": "2026-12-17T23:59:00-05:00"
   },
   {
-   "id": "2026-12-07-phil-collins-gma-health",
-   "text": "💙 Phil Collins says he's 'bounced back, hugely' after his 2024 health scare",
-   "artists": [
-    "Phil Collins",
-    "Genesis"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-15T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-rock-hall-2026-abc-special",
-   "text": "🏆 Congrats to Rock & Roll Hall of Famers Phil Collins, Luther Vandross and Sade",
-   "artists": [
-    "Phil Collins",
-    "Luther Vandross",
-    "Sade"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-15T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-eagles-hotel-california-50",
-   "text": "🎸 Happy 50th to the Eagles' 'Hotel California', released December 8, 1976",
-   "artists": [
-    "Eagles"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-15T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-06-faith-no-more-2027-world-tour",
    "text": "🎸 Faith No More take their reunion worldwide in 2027, with U.S. festival dates in May",
    "artists": [
@@ -173,15 +125,6 @@
    "end": "2026-12-18T23:59:00-05:00"
   },
   {
-   "id": "2026-12-06-rolling-stones-touring-hold",
-   "text": "🎸 Ronnie Wood: the Stones will hit the road again when Keith Richards is ready",
-   "artists": [
-    "Rolling Stones"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-15T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-07-jonathan-cain-staying-journey",
    "text": "🎹 Journey's Jonathan Cain changes his mind about retiring after the Final Frontier tour",
    "artists": [
@@ -189,25 +132,6 @@
    ],
    "start": "2026-12-08T12:00:00-05:00",
    "end": "2026-12-16T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-04-cliff-richard-uk-number-one",
-   "text": "🏆 Cliff Richard, 86, tops the UK album chart again with 'Only Number Ones'",
-   "artists": [
-    "Cliff Richard"
-   ],
-   "start": "2026-12-07T15:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-04-animals-boom-boom-box-set",
-   "text": "📀 New Animals box set out now: 'Boom Boom: The Ultimate Animals 1963-1966'",
-   "artists": [
-    "Animals",
-    "Eric Burdon"
-   ],
-   "start": "2026-12-07T16:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
   },
   {
    "id": "2026-12-07-styx-chicago-2027",
@@ -220,158 +144,6 @@
    "end": "2026-12-17T23:59:00-05:00"
   },
   {
-   "id": "2026-12-06-kevin-godley",
-   "text": "🕯️ Remembering Kevin Godley of 10cc, drummer and voice on 'I'm Not in Love'",
-   "artists": [
-    "10cc"
-   ],
-   "start": "2026-12-06T15:00:00-05:00",
-   "end": "2026-12-12T23:59:00-05:00"
-  },
-  {
-   "id": "2026-11-30-paul-mcguinness",
-   "text": "🕯️ Remembering Paul McGuinness, U2's manager from 1978 to 2013",
-   "artists": [
-    "U2"
-   ],
-   "start": "2026-12-03T00:00:00-05:00",
-   "end": "2026-12-07T23:59:00-05:00"
-  },
-  {
-   "id": "2026-11-28-mike-love",
-   "text": "🕯️ Remembering Mike Love of the Beach Boys · 1941–2026",
-   "artists": [
-    "Beach Boys",
-    "The Beach Boys"
-   ],
-   "start": "2026-11-29T00:00:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00"
-  },
-  {
-   "id": "2026-11-30-hornsby-raitt-tour",
-   "text": "🎹 Bruce Hornsby & Bonnie Raitt announce 'The Tide Will Rise' summer 2027 tour · tickets Dec 4",
-   "artists": [
-    "Bruce Hornsby",
-    "Bruce Hornsby & The Range"
-   ],
-   "start": "2026-12-01T06:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00"
-  },
-  {
-   "id": "2026-11-30-eagles-sphere-2027",
-   "text": "🎸 Eagles add two Sphere shows, March 26-27, 2027, after topping a million tickets sold there",
-   "artists": [
-    "Eagles"
-   ],
-   "start": "2026-12-01T06:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00"
-  },
-  {
-   "id": "2026-11-28-journey-farewell-wrap",
-   "text": "🎸 Journey's not done yet: New Year's Eve at the Cosmopolitan in Las Vegas · tickets Dec 2",
-   "artists": [
-    "Journey"
-   ],
-   "start": "2026-12-01T08:00:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00"
-  },
-  {
-   "id": "2026-11-30-deep-purple-2027",
-   "text": "🎸 Deep Purple return in 2027: about two dozen shows, Feb to June, after Ian Gillan's health scare",
-   "artists": [
-    "Deep Purple"
-   ],
-   "start": "2026-12-01T06:00:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-01-toto-2027-north-america",
-   "text": "🎹 Toto add spring 2027 dates in Canada and the U.S. for their 50th anniversary · tickets Dec 4",
-   "artists": [
-    "Toto"
-   ],
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-01-zz-top-2027-hot-one",
-   "text": "🎸 ZZ Top's 'The Hot One' tour hits the road Feb 25 to April 30, 2027 · tickets Dec 4",
-   "artists": [
-    "ZZ Top",
-    "Zz Top"
-   ],
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-01-lynyrd-skynyrd-2027-dates",
-   "text": "🎸 Lynyrd Skynyrd open the 2027 Ohio State Fair on July 28 · tickets Friday, Dec 4",
-   "artists": [
-    "Lynyrd Skynyrd"
-   ],
-   "start": "2026-12-01T16:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-02-maceo-parker",
-   "text": "🕯️ Remembering Maceo Parker, James Brown's sax man",
-   "artists": [
-    "James Brown",
-    "Parliament"
-   ],
-   "start": "2026-12-02T12:00:00-05:00",
-   "end": "2026-12-08T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-02-foo-fighters-2027-north-america",
-   "text": "🎸 Foo Fighters bring the 'Take Cover' tour to North America, May 11 to Aug 27, 2027 · tickets Dec 10",
-   "artists": [
-    "Foo Fighters"
-   ],
-   "start": "2026-12-02T13:00:00-05:00",
-   "end": "2026-12-12T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-03-pink-floyd-animals-50-dogs",
-   "text": "🐷 Pink Floyd share an unheard early mix of 'Dogs' · 'Animals 50' arrives Jan 22",
-   "artists": [
-    "Pink Floyd"
-   ],
-   "start": "2026-12-03T09:00:00-05:00",
-   "end": "2026-12-13T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-04-rick-springfield-hitsville",
-   "text": "🎸 Rick Springfield: new album due in April, and a tour with REO's Kevin Cronin and John Cafferty",
-   "artists": [
-    "Rick Springfield",
-    "REO Speedwagon"
-   ],
-   "start": "2026-12-05T23:00:00-05:00",
-   "end": "2026-12-14T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-07-kennedy-center-honors-anka-foster",
-   "text": "🏅 Congrats to Paul Anka and David Foster, 2026 Kennedy Center Honorees (Dec 7)",
-   "artists": [
-    "Paul Anka",
-    "Paul Anka w Odia Coates",
-    "David Foster",
-    "Airplay"
-   ],
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": "2026-12-13T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-04-laurence-rosenthal",
-   "text": "🕯️ Remembering Laurence Rosenthal, composer of the Fantasy Island theme · 1926–2026",
-   "artists": [
-    "Laurence Rosenthal"
-   ],
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-06-paul-simon-final-anz-tour",
    "text": "🎶 Paul Simon announces his final Australia & New Zealand tour, March–April 2027",
    "artists": [
@@ -380,15 +152,6 @@
    ],
    "start": "2026-12-06T17:00:00-05:00",
    "end": "2026-12-16T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-06-jeanne-pruett",
-   "text": "🕯️ Remembering Jeanne Pruett, 'Satin Sheets' singer and Grand Ole Opry star, 91",
-   "artists": [
-    "Jeanne Pruett"
-   ],
-   "start": "2026-12-06T18:30:00-05:00",
-   "end": "2026-12-13T23:59:00-05:00"
   },
   {
    "id": "2026-12-06-happy-together-2027",
@@ -400,16 +163,6 @@
    ],
    "start": "2026-12-07T12:00:00-05:00",
    "end": "2026-12-17T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-05-dolly-parton-cnn-heroes-legacy",
-   "text": "💛 Dolly Parton honored with CNN's Heroes Legacy Award for a lifetime of giving",
-   "artists": [
-    "Dolly Parton",
-    "Kenny Rogers with Dolly Parton"
-   ],
-   "start": "2026-12-07T12:00:00-05:00",
-   "end": "2026-12-13T23:59:00-05:00"
   }
  ]
 }
