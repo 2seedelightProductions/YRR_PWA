@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-17-pat-vegas",
+   "text": "🕯️ Remembering Redbone's Pat Vegas, 'Come and Get Your Love.' Your 45's Are 50 tribute encores Sun & Wed",
+   "artists": [
+    "Redbone"
+   ],
+   "start": "2026-12-20T00:00:00-05:00",
+   "end": "2026-12-23T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-07-james-taylor-home-fire",
    "text": "James Taylor lost his Berkshires home to a fire Dec 7. No one was hurt, and he says they're grateful",
    "artists": [
