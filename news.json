@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-07-james-taylor-home-fire",
+   "text": "James Taylor lost his Berkshires home to a fire Dec 7. No one was hurt, and he says they're grateful",
+   "artists": [
+    "James Taylor"
+   ],
+   "start": "2026-12-20T00:00:00-05:00",
+   "end": "2026-12-27T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-12-lee-majors",
    "text": "🕯️ Remembering Lee Majors, TV's Six Million Dollar Man, who sang The Fall Guy theme 'Unknown Stuntman'",
    "artists": [
@@ -12,43 +21,6 @@
    "end": "2026-12-20T23:59:00-05:00"
   },
   {
-   "id": "2026-12-09-zz-top-uk-2027",
-   "text": "🎸 ZZ Top take 'The Hot One!' tour to the UK next July: Manchester, Wolverhampton, London",
-   "artists": [
-    "ZZ Top",
-    "Zz Top"
-   ],
-   "start": "2026-12-10T12:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-09-deen-castronovo-leaves-journey",
-   "text": "🥁 Journey drummer Deen Castronovo steps down to focus on himself and his family",
-   "artists": [
-    "Journey"
-   ],
-   "start": "2026-12-09T12:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-u2-2027-more-stadium-shows",
-   "text": "🎸 U2 add five more North American stadium shows for 2027; tickets on sale Dec. 14",
-   "artists": [
-    "U2"
-   ],
-   "start": "2026-12-09T09:00:00-05:00",
-   "end": "2026-12-16T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-the-who-teenage-cancer-trust-2027",
-   "text": "🎤 The Who return to London's Royal Albert Hall in March for two Teenage Cancer Trust nights",
-   "artists": [
-    "Who"
-   ],
-   "start": "2026-12-09T09:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-08-michael-mcdonald-gta-vi-song",
    "text": "🎶 Michael McDonald's new song with Justice opens 'Grand Theft Auto VI'; new Doobies album in the works",
    "artists": [
@@ -56,24 +28,6 @@
     "Doobie Brothers"
    ],
    "start": "2026-12-08T16:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-skynyrd-foreigner-2027-tour",
-   "text": "🎸 Foreigner & Lynyrd Skynyrd team up again: 16 U.S. dates, Aug–Sept 2027",
-   "artists": [
-    "Foreigner"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-heart-2027-dates",
-   "text": "🎤 Heart adds 2027 shows, including two Las Vegas nights with Halestorm in June",
-   "artists": [
-    "Heart"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
    "end": "2026-12-18T23:59:00-05:00"
   },
   {
@@ -87,71 +41,6 @@
    ],
    "start": "2026-12-08T12:00:00-05:00",
    "end": "2026-12-20T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-ronnie-wood-solo-tour-2027",
-   "text": "🎸 Ronnie Wood takes his Ammo Band on a North American solo tour in March",
-   "artists": [
-    "Rolling Stones"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-pink-floyd-dark-side-1000-weeks",
-   "text": "🌙 Pink Floyd's 'Dark Side of the Moon' hits 1,000 weeks on the Billboard 200",
-   "artists": [
-    "Pink Floyd"
-   ],
-   "start": "2026-12-08T10:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-07-elton-john-london-billions-club",
-   "text": "🚀 Elton John and his band play a one-night-only London show on December 17",
-   "artists": [
-    "Elton John"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-06-faith-no-more-2027-world-tour",
-   "text": "🎸 Faith No More take their reunion worldwide in 2027, with U.S. festival dates in May",
-   "artists": [
-    "Faith No More"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-07-jonathan-cain-staying-journey",
-   "text": "🎹 Journey's Jonathan Cain changes his mind about retiring after the Final Frontier tour",
-   "artists": [
-    "Journey"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-16T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-07-styx-chicago-2027",
-   "text": "🎸 Styx & Chicago team up again: Windy Cities Tour, summer 2027 · tickets Fri Dec 11",
-   "artists": [
-    "Chicago",
-    "Styx"
-   ],
-   "start": "2026-12-07T15:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-06-paul-simon-final-anz-tour",
-   "text": "🎶 Paul Simon announces his final Australia & New Zealand tour, March–April 2027",
-   "artists": [
-    "Paul Simon",
-    "Simon & Garfunkel"
-   ],
-   "start": "2026-12-06T17:00:00-05:00",
-   "end": "2026-12-16T23:59:00-05:00"
   },
   {
    "id": "2026-12-06-happy-together-2027",
