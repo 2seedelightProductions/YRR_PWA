@@ -2,6 +2,17 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-20-frankie-valli",
+   "text": "🕯️ Remembering Frankie Valli, the unforgettable voice of the Four Seasons, 1934–2026",
+   "artists": [
+    "Frankie Valli",
+    "Four Seasons",
+    "Frankie Valli & The Four Seasons"
+   ],
+   "start": "2026-12-21T09:45:00-05:00",
+   "end": "2026-12-27T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-17-pat-vegas",
    "text": "🕯️ Remembering Redbone's Pat Vegas, 'Come and Get Your Love.' Your 45's Are 50 tribute encores Sun & Wed",
    "artists": [
@@ -18,26 +29,6 @@
    ],
    "start": "2026-12-20T00:00:00-05:00",
    "end": "2026-12-27T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-12-lee-majors",
-   "text": "🕯️ Remembering Lee Majors, TV's Six Million Dollar Man, who sang The Fall Guy theme 'Unknown Stuntman'",
-   "artists": [
-    "Lee Majors",
-    "Glen A. Larson, Gail Jensen & David Sommerville"
-   ],
-   "start": "2026-12-14T11:30:00-05:00",
-   "end": "2026-12-20T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-michael-mcdonald-gta-vi-song",
-   "text": "🎶 Michael McDonald's new song with Justice opens 'Grand Theft Auto VI'; new Doobies album in the works",
-   "artists": [
-    "Michael McDonald",
-    "Doobie Brothers"
-   ],
-   "start": "2026-12-08T16:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00"
   },
   {
    "id": "2026-12-08-fleetwood-mac-the-chain-doc",
