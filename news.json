@@ -2,6 +2,16 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-22-clint-eastwood",
+   "text": "🕯️ Remembering Clint Eastwood, 1930–2026: jazz lover, film composer, No. 1 country hit with Merle Haggard",
+   "artists": [
+    "Clint Eastwood",
+    "Merle Haggard"
+   ],
+   "start": "2026-12-22T22:30:00-05:00",
+   "end": "2026-12-29T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-20-frankie-valli",
    "text": "🕯️ Remembering Frankie Valli, the unforgettable voice of the Four Seasons, 1934–2026",
    "artists": [
@@ -41,17 +51,6 @@
    ],
    "start": "2026-12-08T12:00:00-05:00",
    "end": "2026-12-20T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-06-happy-together-2027",
-   "text": "🎶 Happy Together tour returns in 2027 with The Cowsills, Jason Scheff and Jay & The Americans",
-   "artists": [
-    "Cowsills",
-    "Jason Scheff",
-    "Jay & The Americans"
-   ],
-   "start": "2026-12-07T12:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00"
   }
  ]
 }
