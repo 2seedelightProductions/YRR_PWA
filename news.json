@@ -2,6 +2,16 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-24-norbert-putnam",
+   "text": "🕯️ Remembering Norbert Putnam (1942–2026), Muscle Shoals bassist and producer of Fogelberg, Baez and Buffett",
+   "artists": [
+    "Dan Fogelberg",
+    "Jimmy Buffett"
+   ],
+   "start": "2026-12-26T11:00:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-22-clint-eastwood",
    "text": "🕯️ Remembering Clint Eastwood, 1930–2026: jazz lover, film composer, No. 1 country hit with Merle Haggard",
    "artists": [
@@ -23,15 +33,6 @@
    "end": "2026-12-27T23:59:00-05:00"
   },
   {
-   "id": "2026-12-17-pat-vegas",
-   "text": "🕯️ Remembering Redbone's Pat Vegas, 'Come and Get Your Love.' Your 45's Are 50 tribute encores Sun & Wed",
-   "artists": [
-    "Redbone"
-   ],
-   "start": "2026-12-20T00:00:00-05:00",
-   "end": "2026-12-23T23:59:00-05:00"
-  },
-  {
    "id": "2026-12-07-james-taylor-home-fire",
    "text": "James Taylor lost his Berkshires home to a fire Dec 7. No one was hurt, and he says they're grateful",
    "artists": [
@@ -39,18 +40,6 @@
    ],
    "start": "2026-12-20T00:00:00-05:00",
    "end": "2026-12-27T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-08-fleetwood-mac-the-chain-doc",
-   "text": "🎬 'Fleetwood Mac: The Chain' documentary premieres Jan. 29 on Apple TV",
-   "artists": [
-    "Fleetwood Mac",
-    "Stevie Nicks",
-    "Lindsey Buckingham",
-    "Lindsey Buckingham & Stevie Nicks"
-   ],
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": "2026-12-20T23:59:00-05:00"
   }
  ]
 }
