@@ -75,3 +75,7 @@ PWAs **must be served over HTTPS** from a real domain. Here are 3 free options:
 - Audio continues as long as the app is open (background audio depends on device OS)
 - The actual radio stream is always loaded live from yachtrockinradio.com
 - This wrapper does NOT host or redistribute any radio content
+
+## News desk lines (news.json)
+
+`news.json` is written by the YRR news desk (YRR_Prep_Hub `tools/news_desk.py crawl`); don't edit it by hand. Each item has `text`, `start`, `end` and `artists`: the line shows in the now-playing strip between start and end, mixed into the station promos, and whenever one of its artists plays. An item with `"icon": true` (a tribute to a household name) also gets a guaranteed slot at least once an hour on each listener's app for its whole run (v1.6.1).
