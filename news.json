@@ -2,6 +2,15 @@
  "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
  "items": [
   {
+   "id": "2026-12-31-louie-perez",
+   "text": "🕯️ Remembering Louie Pérez (1953–2026), Los Lobos co-founder who co-wrote \"Will the Wolf Survive?\"",
+   "artists": [
+    "Los Lobos"
+   ],
+   "start": "2027-01-01T10:00:00-05:00",
+   "end": "2027-01-08T23:59:00-05:00"
+  },
+  {
    "id": "2026-12-24-norbert-putnam",
    "text": "🕯️ Remembering Norbert Putnam (1942–2026), Muscle Shoals bassist and producer of Fogelberg, Baez and Buffett",
    "artists": [
@@ -10,36 +19,6 @@
    ],
    "start": "2026-12-26T11:00:00-05:00",
    "end": "2027-01-02T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-22-clint-eastwood",
-   "text": "🕯️ Remembering Clint Eastwood, 1930–2026: jazz lover, film composer, No. 1 country hit with Merle Haggard",
-   "artists": [
-    "Clint Eastwood",
-    "Merle Haggard"
-   ],
-   "start": "2026-12-22T22:30:00-05:00",
-   "end": "2026-12-29T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-20-frankie-valli",
-   "text": "🕯️ Remembering Frankie Valli, the unforgettable voice of the Four Seasons, 1934–2026",
-   "artists": [
-    "Frankie Valli",
-    "Four Seasons",
-    "Frankie Valli & The Four Seasons"
-   ],
-   "start": "2026-12-21T09:45:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00"
-  },
-  {
-   "id": "2026-12-07-james-taylor-home-fire",
-   "text": "James Taylor lost his Berkshires home to a fire Dec 7. No one was hurt, and he says they're grateful",
-   "artists": [
-    "James Taylor"
-   ],
-   "start": "2026-12-20T00:00:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00"
   }
  ]
 }
