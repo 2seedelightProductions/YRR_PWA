@@ -1,5 +1,5 @@
 {
- "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays.",
+ "_how": "Written by the YRR news desk (YRR_Prep_Hub tools/news_desk.py). Do not edit by hand. Each line shows in the crawl between start and end, and while any of its artists plays. Lines with icon true also get a guaranteed slot at least once an hour.",
  "items": [
   {
    "id": "2026-12-31-louie-perez",

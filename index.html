@@ -1815,7 +1815,7 @@ const STREAM_URL    = 'https://streaming.live365.com/a78484';
 const META_URL      = 'https://api.live365.com/station/a78484';
 const META_INTERVAL    = 12000;
 const METADATA_DELAY_MS = 45000; // ms to hold metadata before display — tune range 30000–60000
-const APP_VERSION   = 'v1.6.0';
+const APP_VERSION   = 'v1.6.1';
 const VOTE_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzjSRhTlDhUPcEvnHFQWntK5jd5pGPiI4WI-ULOelVTt0-PjcpOdaat3FbSux4dCS2Vgg/exec';
 
 // ── State ────────────────────────────────────────────────────────
@@ -3225,6 +3225,41 @@ async function refreshTourLine(artist) {
   _songTour = tour; _songFixed = fixed; _songSlot = 0;
   songTick();
 }
+
+// ── Icon tributes: guaranteed hourly slot ──
+// A news-desk line marked "icon": true (a tribute to a household name) shows in
+// the strip at least once an hour for its whole run, whatever is playing, so it
+// never depends on one of that person's songs coming up. Its artist tie-ins
+// still work as extras. Each showing holds one slot (20 s, or one full crawl).
+const ICON_EVERY_MS = 60 * 60 * 1000;
+let _iconShowing = false;
+function iconDue() {
+  const now = Date.now();
+  return activePromos().filter(p => p.kind === 'news' && p.icon && p.id)
+    .find(p => now - (+localStorage.getItem('yrrIcon:' + p.id) || 0) >= ICON_EVERY_MS);
+}
+function iconTick() {
+  if (_iconShowing || _swagOpen || document.visibilityState !== 'visible') return;
+  if (!document.getElementById('npIdle')) return;
+  const p = iconDue();
+  if (!p) return;
+  _iconShowing = true;
+  try { localStorage.setItem('yrrIcon:' + p.id, String(Date.now())); } catch (_) {}
+  const artist = _tourFor, inBreak = _inBreak, hadPromos = !!_promoIv;
+  stopSongRotation();
+  showExtraLine(p.text, p.url, ms => {
+    setTimeout(() => {
+      _iconShowing = false;
+      if (_swagOpen) return;                                  // giveaway took the strip
+      if (_inBreak) { if (inBreak) { stopPromoTimer(); startPromos(); } return; }
+      if (artist && artist === _tourFor) { _tourFor = ''; refreshTourLine(artist); }
+      else if (!_tourFor) { if (hadPromos) startPromos(); else stopPromos(); }  // a new song took over otherwise
+    }, Math.max(ms || 0, SONG_SLOT_MS));
+  });
+}
+setInterval(iconTick, 60 * 1000);
+setTimeout(iconTick, 8000);                                    // after the first promo/news load
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') setTimeout(iconTick, 3000); });
 
 // ── Swag giveaway: 3 short unannounced windows a day (server decides) ──
 let _swagOpen = false;

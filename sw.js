@@ -1,9 +1,10 @@
-// Yacht Rock Radio PWA — Service Worker v1.6.0 120126 (news desk lines in the crawl)
+// Yacht Rock Radio PWA — Service Worker v1.6.1 010127 (icon tributes get an hourly crawl slot)
+// v1.6.0 120126: news desk lines in the crawl
 // v1.5.2: Stream/media requests now BYPASS the service worker entirely.
 // Previously respondWith(fetch()) proxied the endless Live365 stream through
 // the SW; when the browser froze/killed the SW (screen off, app backgrounded)
 // the stream died after the buffer drained.
-const CACHE_NAME = 'yacht-rock-v1-6-0';
+const CACHE_NAME = 'yacht-rock-v1-6-1';
 const SHELL_FILES = [
   '/',
   '/index.html',
